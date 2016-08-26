@@ -4,6 +4,7 @@ Our testing system uses the following technologies:
 sing
  - [Kitchen Test](http://kitchen.ci/)
  - [Serverspec](http://serverspec.org/)
+ - [Foodcritic](http://www.foodcritic.io/)
 
 To install them, just type `bundle` from the root folder of the project.
 
@@ -52,7 +53,7 @@ However, this is the test flow that we use internally.
  6. Run kitchen-test to see if the tests are passing
  7. Repeat steps from 4 to 6 up until you are satisfied with your result
  8. Destroy your local instance ( `bundle exec rake integration:docker[community, converge]` )
- 9. RUN [FOODCRITIC](http://www.foodcritic.io/) either by typing:
+ 9. Run [Foodcritic](http://www.foodcritic.io/) either by typing:
    - foodcritic . 
    - bundle exec rake
     from the root of the project.
