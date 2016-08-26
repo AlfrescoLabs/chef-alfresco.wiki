@@ -1,7 +1,7 @@
 ### Prerequisites
 
 Our testing system uses the following technologies:
-sing
+
  - [Kitchen Test](http://kitchen.ci/)
  - [Serverspec](http://serverspec.org/)
  - [Foodcritic](http://www.foodcritic.io/)
