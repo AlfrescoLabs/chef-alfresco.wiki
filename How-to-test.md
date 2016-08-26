@@ -53,10 +53,9 @@ However, this is the test flow that we use internally.
  6. Run kitchen-test to see if the tests are passing
  7. Repeat steps from 4 to 6 up until you are satisfied with your result
  8. Destroy your local instance ( `bundle exec rake integration:docker[community, converge]` )
- 9. Run [Foodcritic](http://www.foodcritic.io/) either by typing:
+ 9. Run [Foodcritic](http://www.foodcritic.io/) either by typing the following in the project root folder:
    - foodcritic . 
    - bundle exec rake
-    from the root of the project.
  10. Push your results to your local repo
  11. Make a pull request against Alfresco/develop
 
