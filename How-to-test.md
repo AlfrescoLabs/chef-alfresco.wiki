@@ -33,6 +33,12 @@ where:
    - `test` will fire up the machine, launch the test then destroy the instance created
    - `login` will permit you to enter inside the created instance
 
+**warning**: [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) doesn't read well rake requests. To solve this problem, wrap the command in quotation marks, like this:
+
+```
+bundle exec rake 'integration:#{platform}[#{suite},#{action}]'
+```
+
 ### Test workflow
 
 Test setup is largely left to personal preference.
