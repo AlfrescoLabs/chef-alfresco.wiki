@@ -14,7 +14,7 @@ We currently support 2 platforms: Vagrant and Docker.
 
 To use Vagrant, install:
  - [Vagrant](https://www.vagrantup.com/)
- - [VirtualBos](https://www.virtualbox.org/)
+ - [VirtualBox](https://www.virtualbox.org/)
  
 To use Docker, install:
  - [Docker](https://www.docker.com/)
