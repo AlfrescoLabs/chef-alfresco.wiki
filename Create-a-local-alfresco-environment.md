@@ -35,7 +35,7 @@ bundle exec rake integration:#{platform}[community,converge]
 
 Where platform is either `vagrant` or `docker` .
 
-For more info on the usage of the rake tasks , check [https://github.com/Alfresco/chef-alfresco/wiki/How-to-test](our how to test chef-alfresco) guide. 
+For more info on the usage of the rake tasks , check [our how to test chef-alfresco](https://github.com/Alfresco/chef-alfresco/wiki/How-to-test) guide. 
 
 #### Access
 Depending on the platform of your choice, vagrant uses 192.168.33.23 , while docker uses localhost. 
