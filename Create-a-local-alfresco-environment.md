@@ -49,3 +49,11 @@ The only fully functional HTTP endpoint is by default [http://localhost:8800](ht
 - [http://localhost:8060/activiti](http://localhost:8060/activiti) (activiti)
 
 Access to the admin console is via (http://localhost/alfresco/)[http://localhost/alfresco] and then Alfresco Administration Console.
+
+#### Guest Addition error (Vagrant Only)
+
+If you have issues installing the VM Guest Additions, run the following command
+
+```
+sudo ln -s /usr/include/ /lib/modules/3.10.0-123.el7.x86_64/build/
+```
