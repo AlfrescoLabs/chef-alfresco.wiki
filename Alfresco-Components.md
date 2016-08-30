@@ -1,5 +1,3 @@
-Components
----
 For each component, chef-alfresco may include external Chef cookbooks and/or change some attribute's defaults; the logic is implemented in the Chef-Alfresco [default recipe](https://github.com/Alfresco/chef-alfresco/blob/master/recipes/default.rb)
 
 #### tomcat
