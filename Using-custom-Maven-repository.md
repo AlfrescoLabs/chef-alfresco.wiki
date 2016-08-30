@@ -1,5 +1,3 @@
-Using custom Maven repository
----
 You can configure your own Maven repository:
 - Create `test/integration/data_bags/maven_repos/mymvnrepo.json`:
 ```
