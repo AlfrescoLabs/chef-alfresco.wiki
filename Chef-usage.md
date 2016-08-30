@@ -1,6 +1,3 @@
-Chef Usage
----
-
 Add `alfresco::default` in your `run_list`.
 
 You can optionally shop through the [recipe list](https://github.com/Alfresco/chef-alfresco/blob/master/recipes) and customise your run, though it is advised (some ordering must be respected and may not be trivial) to use `alfresco::default` and define `node['alfresco']['components']` as explained below.
