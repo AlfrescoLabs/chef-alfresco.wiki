@@ -1,6 +1,3 @@
-Default Configurations
----
-
 The most important configurations of chef-alfresco can be found in [attributes/default.rb](https://github.com/Alfresco/chef-alfresco/blob/master/attributes/default.rb); hereby the most important ones, as they define the components to use and the deployment features to enable:
 
 ```
