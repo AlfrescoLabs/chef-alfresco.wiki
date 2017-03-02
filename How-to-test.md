@@ -7,7 +7,7 @@ Follow the instructions in [how to create a local environment](https://github.co
 Depending on the platform of your choice, you can fire a complete test suite by running:
 
 ```
-bundle exec rake integration:#{platform}[#{suite},#{action}]
+chef exec bundle exec rake integration:#{platform}[#{suite},#{action}]
 ```
 
 where:
