@@ -22,7 +22,7 @@ where:
 **warning**: [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) doesn't read rake arguments well. To solve this problem, wrap the command in quotation marks, like this:
 
 ```
-bundle exec rake 'integration:#{platform}[#{suite},#{action}]'
+chef exec bundle exec rake 'integration:#{platform}[#{suite},#{action}]'
 ```
 
 ### Test workflow
@@ -32,15 +32,15 @@ However, this is the test flow that we use internally.
 
  1. Fork and Create a new branch from develop
  2. Fire up a local alfresco instance ( `bundle exec rake integration:docker[community, converge]` )
- 3. Run the existing tests, to be sure that you are working on a clean slate ( `bundle exec rake integration:docker[community, verify]` )
+ 3. Run the existing tests, to be sure that you are working on a clean slate ( `chef exec bundle exec rake integration:docker[community, verify]` )
  4. Write your tests first (under test//integration/#{suite_name}, then your features in Chef
  5. Run converge again (to bring the new changes to the existing environment)
  6. Run kitchen-test to see if the tests are passing
  7. Repeat steps from 4 to 6 up until you are satisfied with your result
  8. Destroy your local instance ( `bundle exec rake integration:docker[community, converge]` )
  9. Run [Foodcritic](http://www.foodcritic.io/) either by typing the following in the project root folder:
-   - `foodcritic .`
-   - `bundle exec rake`
+   - `chef exec foodcritic .`
+   - `chef exec bundle exec rake`
  10. Push your results to your local repo
  11. Make a pull request against `Alfresco/develop`
 
