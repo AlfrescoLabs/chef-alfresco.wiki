@@ -2,6 +2,22 @@
 
 Follow the instructions in [how to create a local environment](https://github.com/Alfresco/chef-alfresco/wiki/Create-a-local-alfresco-environment) first, to install the essential tools to proceed.
 
+### Download the dependencies
+
+Download ruby dependencies by typing
+
+```
+chef exec bundle
+```
+
+Download chef dependencies by typing:
+
+```
+chef exec berks
+```
+
+You are now ready for your first converge!
+
 ### Run the local environment
 
 Depending on the platform of your choice, you can fire a complete test suite by running:
